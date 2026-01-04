@@ -1,0 +1,64 @@
+body{
+    background: #add8e6;
+    margin: 0;
+    padding: 20px;
+    font-family: Arial;
+}
+
+/* Contenedor general */
+.container{
+    width: 90%;
+    margin: auto;
+}
+.container::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+/* Cada columna flotada */
+.col{
+    float: left;
+    width: 33.33%;
+    padding: 5px;
+    box-sizing: border-box;
+}
+
+/* Las cajas */
+.box{
+    margin-bottom: 10px;
+    padding: 10px;
+    color: #000;
+    font-weight: bold;
+}
+
+/* Alturas exactas según tu imagen */
+.box1{ height: 70px;  background: #ff6b6b; }
+.box2{ height: 180px; background: #ff8c42; }
+.box3{ height: 70px;  background: #ffc857; }
+.box4{ height: 230px; background: #dbff76; }
+
+.box5{ height: 360px; background: #9cff57; }
+.box6{ height: 100px; background: #57ffa5; }
+.box7{ height: 120px; background: #57d9ff; }
+
+.box8{ height: 260px; background: #5793ff; }
+.box9{ height: 120px; background: #9057ff; }
+.box10{ height: 200px; background: #ff57cf; }
+
+.clear{ clear: both; }
+
+/* RESPONSIVE */
+/* 2 columnas en tablets */
+@media(max-width: 900px){
+    .col{
+        width: 50%;
+    }
+}
+
+/* 1 columna en móviles */
+@media(max-width: 600px){
+    .col{
+        width: 100%;
+    }
+}
